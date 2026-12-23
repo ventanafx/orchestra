@@ -1,0 +1,787 @@
+<!-- wp:group {"className":"yk-city-page","layout":{"type":"default"}} -->
+<div class="wp-block-group yk-city-page"><!-- wp:group {"className":"yk-city-section yk-city-hero","layout":{"type":"default"}} -->
+<div class="wp-block-group yk-city-section yk-city-hero"><!-- wp:group {"className":"yk-city-hero__text","layout":{"type":"default"}} -->
+<div class="wp-block-group yk-city-hero__text"><!-- wp:shortcode -->
+[yk_city_breadcrumbs]
+<!-- /wp:shortcode -->
+
+<!-- wp:paragraph {"className":"yk-city-eyebrow"} -->
+<p class="yk-city-eyebrow">Партнёрский проект · Москва</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:kadence/advancedheading {"level":1,"uniqueID":"128_af9893-9e","kadenceDynamic":{"content":{"enable":true,"source":"","field":"post|post_custom_field","custom":"","para":"acf_meta|h1_title","before":"","after":"","fallback":"Работа курьером в Яндекс Еде — Москва","relate":"","relcustom":"","shouldReplace":1}}} -->
+<h1 class="kt-adv-heading128_af9893-9e wp-block-kadence-advancedheading" data-kb-block="kb-adv-heading128_af9893-9e"><span data-field="post|post_custom_field" data-para="acf_meta|h1_title" data-fallback="Работа курьером в Яндекс Еде — Москва" class="kb-inline-dynamic">dynamic text placeholder</span></h1>
+<!-- /wp:kadence/advancedheading -->
+
+<!-- wp:kadence/dynamichtml {"uniqueID":"128_9ed886-f4","field":"post|post_custom_field","metaField":"acf_meta|city_intro"} /-->
+
+<!-- wp:paragraph {"className":"yk-city-chip"} -->
+<p class="yk-city-chip">3 формата: пеший, вело, авто</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:buttons {"className":"yk-city-actions"} -->
+<div class="wp-block-buttons yk-city-actions"><!-- wp:button {"className":""} -->
+<div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="#calc">Рассчитать доход</a></div>
+<!-- /wp:button -->
+
+<!-- wp:button {"className":"yk-city-btn\u002d\u002dsecondary"} -->
+<div class="wp-block-button yk-city-btn--secondary"><a class="wp-block-button__link wp-element-button" href="#steps">Как стать курьером</a></div>
+<!-- /wp:button --></div>
+<!-- /wp:buttons --></div>
+<!-- /wp:group -->
+
+<!-- wp:group {"className":"yk-city-hero__media"} -->
+<div class="wp-block-group yk-city-hero__media"><!-- wp:kadence/image {"sizeSlug":"full","uniqueID":"128_5a2197-f0","kadenceDynamic":{"url":{"enable":true,"useRepeaterContext":false,"source":"","field":"post|post_custom_field","custom":"","para":"acf_meta|city_hero_image","before":"","after":"","fallback":"","relate":"","relcustom":""}}} -->
+<figure class="wp-block-kadence-image kb-image128_5a2197-f0 size-full"><img src="https://ya-kurier.local/wp-content/uploads/2026/12/14.webp" alt="" class="kb-img"/></figure>
+<!-- /wp:kadence/image --></div>
+<!-- /wp:group --></div>
+<!-- /wp:group -->
+
+<!-- wp:group {"className":"yk-city-section yk-city-calc","layout":{"type":"default"},"anchor":"calc"} -->
+<div id="calc" class="wp-block-group yk-city-section yk-city-calc"><!-- wp:heading -->
+<h2 class="wp-block-heading">Калькулятор дохода курьера в городе Москва</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Выберите формат, дни и часы — калькулятор покажет ориентировочный расчёт за условные 4 недели (28 дней) по данным партнёрской программы. Это ориентир, а не обещание заработка.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:group {"className":"yk-city-panel","layout":{"type":"default"}} -->
+<div class="wp-block-group yk-city-panel"><!-- wp:shortcode -->
+[yk_city_calc]
+<!-- /wp:shortcode --></div>
+<!-- /wp:group -->
+
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">Как читать результат</h3>
+<!-- /wp:heading -->
+
+<!-- wp:list -->
+<ul class="wp-block-list"><!-- wp:list-item -->
+<li>Базовая часть рассчитывается за условные четыре недели (28 дней), а не за календарный месяц.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Реферальный бонус показывается отдельно и в основной результат не входит.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Количество приглашённых по умолчанию — 0; его можно изменить кнопками «+» и «−».</li>
+<!-- /wp:list-item --></ul>
+<!-- /wp:list -->
+
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">Как рассчитывается результат</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Калькулятор считает ориентировочный результат за условные 4 недели. Он зависит от выбранного формата, количества часов в день и дней в неделю. Этот период не равен календарному месяцу.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Реферальный бонус рассчитывается отдельно от оплаты за доставки.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">Что не входит в расчёт</h3>
+<!-- /wp:heading -->
+
+<!-- wp:list -->
+<ul class="wp-block-list"><!-- wp:list-item -->
+<li>чаевые;</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>разовые надбавки и акции, не заложенные в ставку;</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>налоги;</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>время простоя;</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>расходы на топливо и парковку (для автомобиля).</li>
+<!-- /wp:list-item --></ul>
+<!-- /wp:list -->
+
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">От чего зависит результат</h3>
+<!-- /wp:heading -->
+
+<!-- wp:list -->
+<ul class="wp-block-list"><!-- wp:list-item -->
+<li>формат: у пешего, вело- и автокурьера разные ставки;</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>количество часов в день и дней в неделю;</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>город;</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>число приглашённых (для реферальной надбавки).</li>
+<!-- /wp:list-item --></ul>
+<!-- /wp:list -->
+
+<!-- wp:paragraph -->
+<p>На реальный доход также влияет фактическая загруженность смены и другие факторы, которые калькулятор не учитывает.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">Какие данные используются</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Ставки — из данных партнёрской программы (это не официально опубликованные тарифы сервиса).</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Расчёт не является гарантией фактического заработка или офертой. Ставки и условия могут меняться — сверяйтесь с действующими правилами сервиса и партнёрской программы.</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:group -->
+
+<!-- wp:group {"className":"yk-city-section yk-city-formats","layout":{"type":"default"}} -->
+<div class="wp-block-group yk-city-section yk-city-formats"><!-- wp:heading -->
+<h2 class="wp-block-heading">Форматы доставки: пеший, велосипед или самокат, автомобиль</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Формат — это то, как вы передвигаетесь по городу. От него зависят и ставка, и расходы, которые появятся.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:group {"className":"yk-city-grid","layout":{"type":"default"}} -->
+<div class="wp-block-group yk-city-grid"><!-- wp:group {"className":"yk-city-card","layout":{"type":"default"}} -->
+<div class="wp-block-group yk-city-card"><!-- wp:image {"id":125,"sizeSlug":"full","linkDestination":"none"} -->
+<figure class="wp-block-image size-full"><img src="https://ya-kurier.local/wp-content/uploads/2026/12/3.webp" alt="" class="wp-image-125"/></figure>
+<!-- /wp:image -->
+
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">Пеший курьер</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Самый простой старт: собственный транспорт не нужен.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":4} -->
+<h4 class="wp-block-heading">Что нужно</h4>
+<!-- /wp:heading -->
+
+<!-- wp:list -->
+<ul class="wp-block-list"><!-- wp:list-item -->
+<li>Телефон с приложением сервиса.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Требования к термосумке в Москве — в разделе «Особенности работы в Москве».</li>
+<!-- /wp:list-item --></ul>
+<!-- /wp:list -->
+
+<!-- wp:heading {"level":4} -->
+<h4 class="wp-block-heading">Ограничения</h4>
+<!-- /wp:heading -->
+
+<!-- wp:list -->
+<ul class="wp-block-list"><!-- wp:list-item -->
+<li>Скорость передвижения ограничена, время и радиус доставки зависят от расстояния и погоды.</li>
+<!-- /wp:list-item --></ul>
+<!-- /wp:list --></div>
+<!-- /wp:group -->
+
+<!-- wp:group {"className":"yk-city-card","layout":{"type":"default"}} -->
+<div class="wp-block-group yk-city-card"><!-- wp:image {"id":126,"sizeSlug":"full","linkDestination":"none"} -->
+<figure class="wp-block-image size-full"><img src="https://ya-kurier.local/wp-content/uploads/2026/12/4.webp" alt="" class="wp-image-126"/></figure>
+<!-- /wp:image -->
+
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">Велосипед или самокат</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Вариант, если велосипед или самокат уже есть.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":4} -->
+<h4 class="wp-block-heading">Что нужно</h4>
+<!-- /wp:heading -->
+
+<!-- wp:list -->
+<ul class="wp-block-list"><!-- wp:list-item -->
+<li>Велосипед или самокат.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Требования к велосипедам и СИМ в Москве — в разделе «Особенности работы в Москве» (по информации Единого транспортного портала Москвы).</li>
+<!-- /wp:list-item --></ul>
+<!-- /wp:list -->
+
+<!-- wp:heading {"level":4} -->
+<h4 class="wp-block-heading">Ограничения</h4>
+<!-- /wp:heading -->
+
+<!-- wp:list -->
+<ul class="wp-block-list"><!-- wp:list-item -->
+<li>Зависит от погоды и сезона.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Требования и ограничения по скорости в Москве описаны в разделе «Особенности работы в Москве» (по информации Единого транспортного портала Москвы).</li>
+<!-- /wp:list-item --></ul>
+<!-- /wp:list --></div>
+<!-- /wp:group -->
+
+<!-- wp:group {"className":"yk-city-card","layout":{"type":"default"}} -->
+<div class="wp-block-group yk-city-card"><!-- wp:image {"id":127,"sizeSlug":"full","linkDestination":"none"} -->
+<figure class="wp-block-image size-full"><img src="https://ya-kurier.local/wp-content/uploads/2026/12/5.webp" alt="" class="wp-image-127"/></figure>
+<!-- /wp:image -->
+
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">Автокурьер</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Вариант, если у вас уже есть автомобиль и вы готовы учитывать расходы на топливо и парковку.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":4} -->
+<h4 class="wp-block-heading">Что нужно</h4>
+<!-- /wp:heading -->
+
+<!-- wp:list -->
+<ul class="wp-block-list"><!-- wp:list-item -->
+<li>Автомобиль.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Предсменный осмотр автомобиля в Москве — в разделе «Особенности работы в Москве» (по информации Единого транспортного портала Москвы).</li>
+<!-- /wp:list-item --></ul>
+<!-- /wp:list -->
+
+<!-- wp:heading {"level":4} -->
+<h4 class="wp-block-heading">Ограничения</h4>
+<!-- /wp:heading -->
+
+<!-- wp:list -->
+<ul class="wp-block-list"><!-- wp:list-item -->
+<li>Расходы на топливо и парковку.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Требования к автомобилю — в разделе «Особенности работы в Москве».</li>
+<!-- /wp:list-item --></ul>
+<!-- /wp:list --></div>
+<!-- /wp:group --></div>
+<!-- /wp:group -->
+
+<!-- wp:paragraph -->
+<p>У курьеров есть скидки до 40% на покупку и ремонт велосипедов и самокатов у партнёров сервиса, а также специальная цена на аренду транспорта у партнёров. Условия и актуальность акций уточняйте у партнёров.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>В калькуляторе для каждого формата предусмотрено отдельное значение ставки. Выберите пешую доставку, велосипед или автомобиль, чтобы посмотреть ориентировочный расчёт.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p><a href="#calc">Посчитать доход в калькуляторе</a></p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:group -->
+
+<!-- wp:group {"className":"yk-city-section yk-city-how","layout":{"type":"default"}} -->
+<div class="wp-block-group yk-city-section yk-city-how"><!-- wp:heading -->
+<h2 class="wp-block-heading">Как устроена работа курьера</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Если коротко: вы выходите на смену, выполняете заказы и получаете вознаграждение по правилам сервиса. Порядок и детали зависят от сервиса и формата сотрудничества.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:group {"className":"yk-city-grid yk-city-grid\u002d\u002d2","layout":{"type":"default"}} -->
+<div class="wp-block-group yk-city-grid yk-city-grid--2"><!-- wp:group {"className":"yk-city-card yk-city-card\u002d\u002dwhite","layout":{"type":"default"}} -->
+<div class="wp-block-group yk-city-card yk-city-card--white"><!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">Смена в приложении</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Слот — это промежуток времени, в который вы планируете принимать заказы. Вы выбираете доступный слот и выходите на смену в приложении сервиса.</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:group -->
+
+<!-- wp:group {"className":"yk-city-card yk-city-card\u002d\u002dwhite","layout":{"type":"default"}} -->
+<div class="wp-block-group yk-city-card yk-city-card--white"><!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">Заказ</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Получаете заказ и забираете его.</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:group -->
+
+<!-- wp:group {"className":"yk-city-card yk-city-card\u002d\u002dwhite","layout":{"type":"default"}} -->
+<div class="wp-block-group yk-city-card yk-city-card--white"><!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">Доставка</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Доставляете заказ клиенту и передаёте его.</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:group -->
+
+<!-- wp:group {"className":"yk-city-card yk-city-card\u002d\u002dwhite","layout":{"type":"default"}} -->
+<div class="wp-block-group yk-city-card yk-city-card--white"><!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">Вознаграждение</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Получаете оплату по правилам сервиса; периодичность зависит от формата сотрудничества (подробнее — в разделе «Условия и требования»).</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:group --></div>
+<!-- /wp:group -->
+
+<!-- wp:paragraph -->
+<p>Часть факторов от вас не зависит: загруженность смены, погода, дорожная ситуация. Они влияют на количество заказов и время в пути.</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:group -->
+
+<!-- wp:group {"className":"yk-city-section yk-city-conditions","layout":{"type":"default"},"anchor":"conditions"} -->
+<div id="conditions" class="wp-block-group yk-city-section yk-city-conditions"><!-- wp:heading -->
+<h2 class="wp-block-heading">Условия и требования</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Ниже — что указано в официальных материалах сервиса и базе знаний. Условия могут меняться: перед подачей заявки сверьтесь с правилами сервиса.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:details -->
+<details class="wp-block-details"><summary>Кто может</summary><!-- wp:list -->
+<ul class="wp-block-list"><!-- wp:list-item -->
+<li>Возраст — с 18 лет (по официальной странице сервиса).</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Самозанятым партнёром могут стать граждане РФ, а также граждане Беларуси, Казахстана и Кыргызстана.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Граждане Армении: в перечне документов они есть (см. «Документы»), а в перечне для самозанятых не названы — возможность работы уточняйте у сервиса.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Курьерские службы принимают граждан РФ — по трудовому договору или на условиях гражданско-правового договора.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Парковыми курьерами могут стать граждане РФ.</li>
+<!-- /wp:list-item --></ul>
+<!-- /wp:list --></details>
+<!-- /wp:details -->
+
+<!-- wp:details -->
+<details class="wp-block-details"><summary>Документы</summary><!-- wp:list -->
+<ul class="wp-block-list"><!-- wp:list-item -->
+<li>Гражданам РФ: паспорт с пропиской.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Гражданам Киргизии, Казахстана, Белоруссии и Армении: паспорт, регистрация, миграционная карта с целью въезда «Работа» (кроме граждан Белоруссии), СНИЛС, ИНН, ДМС (медицинская страховка).</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Гражданам других стран: паспорт, регистрация, миграционная карта с целью въезда «Работа», СНИЛС, ИНН, ДМС, а также ВНЖ, патент с чеками или РВП для города, в котором вы хотите работать.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Медкнижка: в официальном перечне документов для курьеров 18+ она не указана; однозначного ответа в открытых материалах нет — уточняйте в правилах сервиса и при оформлении.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>В Москве дополнительно понадобится регистрация в КИС «АРТ»: шаги и список документов — в разделе «Как начать».</li>
+<!-- /wp:list-item --></ul>
+<!-- /wp:list --></details>
+<!-- /wp:details -->
+
+<!-- wp:details -->
+<details class="wp-block-details"><summary>График и совмещение</summary><!-- wp:list -->
+<ul class="wp-block-list"><!-- wp:list-item -->
+<li>Слоты бывают двух видов — свободные и плановые.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Свободный слот: можно начать в любое время и в любом месте, длительность — любая. Важно: он не должен быть короче 1 часа и нужно выполнить хотя бы один заказ, иначе система не учтёт его как активность.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Плановый слот начинается в определённом месте и в определённое время: к точке старта нужно прибыть за 10 минут.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Один слот может длиться от 1 до 12 часов. За день можно взять несколько, главное — чтобы суммарно получалось не более 12 часов.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Свободный слот доступен не всегда и не везде: условия выполнения заказов смотрите в приложении.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Если сотрудничаете с курьерской службой, в выборе времени и районов возможны небольшие ограничения.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Ранний уход с планового слота или невыход могут повлиять на доступ к заказам и выплаты. В базе знаний сервиса среди примеров корректировок указаны ранний уход и невыход на плановый слот. Их размеры в открытых материалах не указаны — уточняйте информацию в приложении и правилах сервиса.</li>
+<!-- /wp:list-item --></ul>
+<!-- /wp:list --></details>
+<!-- /wp:details -->
+
+<!-- wp:details -->
+<details class="wp-block-details"><summary>Выплаты</summary><!-- wp:list -->
+<ul class="wp-block-list"><!-- wp:list-item -->
+<li>Самозанятые (прямое сотрудничество). Ежедневные выплаты предусмотрены для прямых курьеров-партнёров в статусе самозанятых. С картой Про деньги приходят в течение 5 минут после выполнения заказа, начисления бонуса или получения чаевых.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Самозанятые. Если выплаты идут на карту Альфа-Банка, СберБанка, Т-Банка, ВТБ или Точка Банка — деньги приходят ежедневно, включая выходные. На карты других банков — ежедневно, кроме субботы и воскресенья; выплаты за пятницу–воскресенье приходят в понедельник.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Самозанятые-нерезиденты. Выплаты приходят с понедельника по четверг; за пятницу–воскресенье — в понедельник.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Курьерские службы. Выплаты от службы — еженедельно, со среды по пятницу; как правило, первая выплата приходит на следующей неделе после начала доставок.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>«Стабильный доход». Отдельная программа: выплаты раз в две недели (подробнее — в блоке о форматах сотрудничества).</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Чаевые. Сервис не берёт с них комиссию. Налоговые удержания зависят от формата сотрудничества — подробнее об этом сказано в пункте «Налоги».</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Налоги. По материалам базы знаний Яндекс Про, для прямых и парковых самозанятых резидентов РФ, работающих через Яндекс Про, применяется налог на профессиональный доход: 4% с заказов физических лиц и 6% с заказов юридических лиц. Налог удерживается со всех доходов, включая бонусы. Для курьеров, сотрудничающих с курьерскими службами по трудовому или гражданско-правовому договору, НДФЛ удерживает и перечисляет служба. Это справочная информация о конкретных форматах сотрудничества, а не универсальная налоговая консультация. Условия и налоговые обязательства следует сверять с действующим законодательством и своим договором.</li>
+<!-- /wp:list-item --></ul>
+<!-- /wp:list --></details>
+<!-- /wp:details -->
+
+<!-- wp:details -->
+<details class="wp-block-details"><summary>Экипировка и что иметь</summary><!-- wp:list -->
+<ul class="wp-block-list"><!-- wp:list-item -->
+<li>Смартфон с приложением сервиса.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Термосумка — требования к ней в Москве описаны в разделе «Особенности работы в Москве».</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Требования к внешнему виду и транспорту в Москве — в том же разделе.</li>
+<!-- /wp:list-item --></ul>
+<!-- /wp:list --></details>
+<!-- /wp:details -->
+
+<!-- wp:paragraph -->
+<p>Перед стартом</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Условия сервиса и городские требования меняются. Перед подачей заявки откройте правила сервиса и базу знаний и сверьте условия на текущую дату.</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:group -->
+
+<!-- wp:group {"className":"yk-city-section yk-city-steps","layout":{"type":"default"},"anchor":"steps"} -->
+<div id="steps" class="wp-block-group yk-city-section yk-city-steps"><!-- wp:heading -->
+<h2 class="wp-block-heading">Как начать работать курьером в Москве</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Путь состоит из заявки, оформления по правилам сервиса и — в Москве — регистрации в городской системе КИС «АРТ». Сроки и детали уточняйте в приложении и на портале.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:group {"className":"yk-city-steps","layout":{"type":"default"}} -->
+<div class="wp-block-group yk-city-steps"><!-- wp:group {"className":"yk-city-step","layout":{"type":"default"}} -->
+<div class="wp-block-group yk-city-step"><!-- wp:paragraph {"className":"yk-city-step__num"} -->
+<p class="yk-city-step__num">01</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:group {"layout":{"type":"default"}} -->
+<div class="wp-block-group"><!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">Оставьте заявку</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Оставьте заявку через партнёрскую программу и дождитесь дальнейших инструкций.</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:group --></div>
+<!-- /wp:group -->
+
+<!-- wp:group {"className":"yk-city-step","layout":{"type":"default"}} -->
+<div class="wp-block-group yk-city-step"><!-- wp:paragraph {"className":"yk-city-step__num"} -->
+<p class="yk-city-step__num">02</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:group {"layout":{"type":"default"}} -->
+<div class="wp-block-group"><!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">Оформление по правилам сервиса</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Сервис проверяет данные и проводит короткое обучение: на официальной странице упоминается быстрый старт — «анкета, короткое обучение — и вы готовы к доставкам». Порядок зависит от формата сотрудничества.</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:group --></div>
+<!-- /wp:group -->
+
+<!-- wp:group {"className":"yk-city-step","layout":{"type":"default"}} -->
+<div class="wp-block-group yk-city-step"><!-- wp:paragraph {"className":"yk-city-step__num"} -->
+<p class="yk-city-step__num">03</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:group {"layout":{"type":"default"}} -->
+<div class="wp-block-group"><!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">Москва: регистрация в КИС «АРТ»</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>По информации Единого транспортного портала Москвы и базы знаний сервиса:</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:list -->
+<ul class="wp-block-list"><!-- wp:list-item -->
+<li>Курьеры всех сервисов доставки в Москве должны быть зарегистрированы в КИС «АРТ» и подтвердить профиль. Это касается и пеших курьеров, и курьеров с иностранным паспортом.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Регистрация проходит через ЕСИА (Госуслуги) или mos.ru. КИС «АРТ» — модуль информационной системы Таксомотор («Аналитика работы такси»).</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Документы: электронная почта, паспорт (для иностранного паспорта — нотариальный перевод и миграционная карта), СНИЛС, ИНН, подтверждённая учётная запись на Госуслугах или mos.ru. Свидетельство об отсутствии судимости и водительское удостоверение прикреплять не нужно.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>После проверки данных присваивается цифровой ID, затем нужно подтвердить профиль.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>В личном кабинете КИС «АРТ» проходят обязательный обучающий курс и тестирование: в курсе — правила безопасного вождения в городе и стандарты работы курьера. Не прошедшие тестирование к работе не допускаются.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>К работе допускаются курьеры, получившие цифровой ID и статус «Активный».</li>
+<!-- /wp:list-item --></ul>
+<!-- /wp:list --></div>
+<!-- /wp:group --></div>
+<!-- /wp:group -->
+
+<!-- wp:group {"className":"yk-city-step","layout":{"type":"default"}} -->
+<div class="wp-block-group yk-city-step"><!-- wp:paragraph {"className":"yk-city-step__num"} -->
+<p class="yk-city-step__num">04</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:group {"layout":{"type":"default"}} -->
+<div class="wp-block-group"><!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">Слоты и первые доставки</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>После допуска выбирайте слоты в приложении и выходите на доставки. Виды слотов и лимиты — в разделе «Условия и требования».</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:group --></div>
+<!-- /wp:group --></div>
+<!-- /wp:group -->
+
+<!-- wp:paragraph -->
+<p>Регистрация через партнёрскую программу не гарантирует трудоустройство: решение принимает сервис и партнёр.</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:group -->
+
+<!-- wp:kadence/rowlayout {"uniqueID":"128_766401-4d","kbVersion":2,"className":"yk-city-section yk-city-content","kadenceConditional":{"postData":{"enable":true,"logic":"AND","conditions":[{"source":"","field":"post|post_content","custom":"","para":"","compare":"not_empty","condition":""}]}}} -->
+<!-- wp:kadence/column -->
+<div class="wp-block-kadence-column"><div class="kt-inside-inner-col"><!-- wp:kadence/dynamichtml {"uniqueID":"128_m514","field":"post|post_content"} /--></div></div>
+<!-- /wp:kadence/column -->
+
+<!-- wp:kadence/column {"id":2} -->
+<div class="wp-block-kadence-column"><div class="kt-inside-inner-col"></div></div>
+<!-- /wp:kadence/column -->
+<!-- /wp:kadence/rowlayout -->
+
+<!-- wp:group {"className":"yk-city-section yk-city-audience","layout":{"type":"default"}} -->
+<div class="wp-block-group yk-city-section yk-city-audience"><!-- wp:heading -->
+<h2 class="wp-block-heading">Кому может подойти работа курьером</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Это не тест на пригодность — просто вопросы, которые помогают понять, стоит ли пробовать.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:group {"className":"yk-city-grid yk-city-grid\u002d\u002d2","layout":{"type":"default"}} -->
+<div class="wp-block-group yk-city-grid yk-city-grid--2"><!-- wp:group {"className":"yk-city-card","layout":{"type":"default"}} -->
+<div class="wp-block-group yk-city-card"><!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">Подработка для студентов и совмещение с учёбой</h3>
+<!-- /wp:heading -->
+
+<!-- wp:heading {"level":4} -->
+<h4 class="wp-block-heading">Ищете подработку во время учёбы?</h4>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Оцените, как несколько рабочих часов могут повлиять на расчёт дохода; возможность совмещения уточните в правилах сервиса.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":4} -->
+<h4 class="wp-block-heading">Нужна подработка к основной работе?</h4>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Оцените, сколько часов в неделю реально готовы выделить, и посмотрите, как это отражается в расчёте; доступность слотов проверьте у сервиса.</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:group --></div>
+<!-- /wp:group -->
+
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">Другие ситуации</h3>
+<!-- /wp:heading -->
+
+<!-- wp:group {"className":"yk-city-grid","layout":{"type":"default"}} -->
+<div class="wp-block-group yk-city-grid"><!-- wp:group {"className":"yk-city-card","layout":{"type":"default"}} -->
+<div class="wp-block-group yk-city-card"><!-- wp:heading {"level":4} -->
+<h4 class="wp-block-heading">Нет опыта в доставке?</h4>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Уточните в правилах сервиса, есть ли требования к опыту и предусмотрено ли обучение: на официальной странице сервиса упоминаются короткое обучение и быстрый старт.</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:group -->
+
+<!-- wp:group {"className":"yk-city-card","layout":{"type":"default"}} -->
+<div class="wp-block-group yk-city-card"><!-- wp:heading {"level":4} -->
+<h4 class="wp-block-heading">Есть автомобиль?</h4>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Сравните формат «авто» с другими форматами и учитывайте, что расчёт дохода зависит от выбранных параметров.</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:group -->
+
+<!-- wp:group {"className":"yk-city-card","layout":{"type":"default"}} -->
+<div class="wp-block-group yk-city-card"><!-- wp:heading {"level":4} -->
+<h4 class="wp-block-heading">Ищете основную занятость?</h4>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>При оценке дохода учитывайте условный период в 4 недели и выбранное количество часов; условия и доступность слотов уточняйте по правилам сервиса.</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:group --></div>
+<!-- /wp:group -->
+
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">Скорее не подойдёт, если…</h3>
+<!-- /wp:heading -->
+
+<!-- wp:list -->
+<ul class="wp-block-list"><!-- wp:list-item -->
+<li>нужен гарантированный доход;</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>не готовы к работе на улице и к физической нагрузке, в том числе в плохую погоду;</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>мало времени на оформление: регистрация, проверка данных, обучение;</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>не подходит зависимость дохода от загруженности смены.</li>
+<!-- /wp:list-item --></ul>
+<!-- /wp:list --></div>
+<!-- /wp:group -->
+
+<!-- wp:kadence/rowlayout {"uniqueID":"128_a65213-eb","kbVersion":2,"className":"yk-city-section yk-city-local","kadenceConditional":{"postData":{"enable":true,"logic":"AND","conditions":[{"source":"","field":"post|post_custom_field","custom":"","para":"acf_meta|section_local","compare":"is_true","condition":""}]}}} -->
+<!-- wp:kadence/column -->
+<div class="wp-block-kadence-column"><div class="kt-inside-inner-col"><!-- wp:group {"className":"yk-city-panel yk-city-local__content","layout":{"type":"default"}} -->
+<div class="wp-block-group yk-city-panel yk-city-local__content"><!-- wp:kadence/dynamichtml {"uniqueID":"128_m516","field":"post|post_custom_field","metaField":"acf_meta|city_local_requirements"} /--></div>
+<!-- /wp:group --></div></div>
+<!-- /wp:kadence/column -->
+
+<!-- wp:kadence/column {"id":2} -->
+<div class="wp-block-kadence-column"><div class="kt-inside-inner-col"></div></div>
+<!-- /wp:kadence/column -->
+<!-- /wp:kadence/rowlayout -->
+
+<!-- wp:group {"className":"yk-city-section yk-city-faq","layout":{"type":"default"},"anchor":"faq"} -->
+<div id="faq" class="wp-block-group yk-city-section yk-city-faq"><!-- wp:heading -->
+<h2 class="wp-block-heading">Частые вопросы</h2>
+<!-- /wp:heading -->
+
+<!-- wp:details -->
+<details class="wp-block-details"><summary>Это официальный сайт Яндекса?</summary><!-- wp:paragraph -->
+<p>Нет. Это независимый информационный проект о работе курьером: мы не являемся официальным сайтом Яндекса и не оформляем приём на работу. Если читатель регистрируется по партнёрской ссылке, проект получает партнёрское вознаграждение; сама регистрация проходит на стороне партнёрской программы.</p>
+<!-- /wp:paragraph --></details>
+<!-- /wp:details -->
+
+<!-- wp:details -->
+<details class="wp-block-details"><summary>Какие требования к смартфону?</summary><!-- wp:paragraph -->
+<p>На официальной странице сервиса приведена инструкция для доставок со смартфоном на iOS: нужно скачать приложение Яндекс Про из App Store и следовать инструкции. Минимальные версии ОС и требования к устройствам в проверенных материалах не указаны — уточняйте их в правилах сервиса и при оформлении.</p>
+<!-- /wp:paragraph --></details>
+<!-- /wp:details -->
+
+<!-- wp:details -->
+<details class="wp-block-details"><summary>Сколько весит заказ?</summary><!-- wp:paragraph -->
+<p>По стандартам сервиса для курьеров 18+ на пешем формате, велосипеде или электровелосипеде действуют нормы нагрузки: женщинам — до 10 кг, мужчинам — до 15 кг. Для автокурьеров в стандартах сервиса указаны отдельные нормы.</p>
+<!-- /wp:paragraph --></details>
+<!-- /wp:details -->
+
+<!-- wp:details -->
+<details class="wp-block-details"><summary>Где посмотреть отчёты о доходе?</summary><!-- wp:paragraph -->
+<p>Ежедневный отчёт по слотам — в приложении Яндекс Про: Главная → Деньги → Доход. Ежемесячный краткий отчёт приходит только самозанятым курьерам-партнёрам на e-mail.</p>
+<!-- /wp:paragraph --></details>
+<!-- /wp:details -->
+
+<!-- wp:details -->
+<details class="wp-block-details"><summary>Есть ли бонус за приглашение новичков?</summary><!-- wp:paragraph -->
+<p>Да, на официальной странице сервиса указано, что можно получать денежные бонусы за приглашение новичков. Размер и условия в этом материале не приведены — смотрите их на странице программы. В калькуляторе реферальная составляющая учитывается отдельно от базового расчёта: расчёт ориентировочный и не означает, что бонус будет начислен.</p>
+<!-- /wp:paragraph --></details>
+<!-- /wp:details -->
+
+<!-- wp:details -->
+<details class="wp-block-details"><summary>Есть ли страхование на слотах?</summary><!-- wp:paragraph -->
+<p>Да: по официальной странице сервиса и статье базы знаний возмещение можно получить при серьёзных травмах, полученных во время слота (тяжкий вред здоровью, переломы). Не покрываются травмы в состоянии опьянения и нанесённые себе самому. Для выплаты нужны справка о травме и обращение в поддержку; решение обычно принимается в течение 2 недель после получения всех документов. Точный список документов и детали условий — у страховой организации.</p>
+<!-- /wp:paragraph --></details>
+<!-- /wp:details -->
+
+<!-- wp:details -->
+<details class="wp-block-details"><summary>Сколько можно заработать курьером?</summary><!-- wp:paragraph -->
+<p>Одной суммы «для всех» нет: доход зависит от формата, количества часов и других условий работы. Прикинуть порядок суммы можно в калькуляторе на этой странице — он считает по выбранным параметрам. Усреднённые цифры мы не публикуем: результат расчёта не гарантирует фактический доход.</p>
+<!-- /wp:paragraph --></details>
+<!-- /wp:details -->
+
+<!-- wp:details -->
+<details class="wp-block-details"><summary>С какого возраста можно стать курьером в Москве?</summary><!-- wp:paragraph -->
+<p>По официальной странице сервиса — с 18 лет.</p>
+<!-- /wp:paragraph --></details>
+<!-- /wp:details --></div>
+<!-- /wp:group -->
+
+<!-- wp:group {"className":"yk-city-section yk-city-cta","layout":{"type":"default"}} -->
+<div class="wp-block-group yk-city-section yk-city-cta"><!-- wp:group {"className":"yk-city-cta-box","layout":{"type":"default"}} -->
+<div class="wp-block-group yk-city-cta-box"><!-- wp:heading -->
+<h2 class="wp-block-heading">Рассматриваете работу курьером в вашем городе?</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Если вы рассматриваете такую работу, можете ознакомиться с условиями сотрудничества и оставить заявку. Решение о подключении курьера принимается сервисом и партнёром.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Мы — независимый партнёрский проект. Переход осуществляется по партнёрской ссылке; решение о сотрудничестве принимает сервис. Расчёт в калькуляторе ориентировочный и не является офертой.</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:group --></div>
+<!-- /wp:group --></div>
+<!-- /wp:group -->
