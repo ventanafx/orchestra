@@ -6,6 +6,11 @@
 **Основание:** `ASTRA_M5_2_CITY_COMPONENT_MAP_FINAL.md` §11 (этап B), §4.1 (Hero), §7, §10; `ASTRA_M5_2_A_BACKUP_REPORT.md` (этап A — PASS; копия `_backup_astra_m5_2_a_element128_20261224_082206`).
 **Режим этого шага:** только чтение кода/данных и подготовка плана.
 
+> **Ред. 2 (24.12.2026) — поправки перед запуском этапа B:**
+> 1. **Part 1:** динамическая привязка изображения (`source="13"`) **убрана** — в Part 1 используется **статическое изображение из медиатеки, attachment ID 75** (`14.webp`). Dynamic Image проверяется **только** в Part 2 (черновой `yc_city`).
+> 2. **Part 1, кнопки:** фиктивные ссылки `#` **не используются** — `kadence/singlebtn` без `link` (рендерится как `<span class="… kb-button …">`, см. `singlebtn-block.php:527`) с тем же оформлением.
+> 3. Остальные решения без изменений: H1 с `before:"Работа курьером в Яндекс Еде — "`; `dynamichtml` с пустым `city_intro`; fallback-проба `city_intro` — опциональна; блок с `city_local_requirements` не добавляется; Part 2 — для Dynamic Image; условия сохранности Element 128 / страницы 137 / Москвы 13 — прежние.
+
 ---
 
 ## 1. Задача и границы этапа B
@@ -58,7 +63,7 @@
 
 - **Dynamic Image принципиально нельзя проверить на `page`** — ни с `source=13`, ни без него (Pro 2.9.5 ищет `/…kb-img…\/>/`, а `kadence/image` с включённой динамикой печатает `<img …>` без `/>`; подтверждено `ASTRA_M5_0D` §2–§4).
 - Для проверки Dynamic Image нужен **контекст `yc_city`**: единственный доступный без изменения PHP/маршрутизации путь — **черновая запись `yc_city`** (вариант A, Part 2), где `is_singular('yc_city')` = true.
-- Обычная `page` **не является** решением для динамического изображения — доказано кодом (нормализатор) и отчётом M5.0D.
+- Обычная `page` **не является** решением для динамического изображения — доказано кодом (нормализатор) и отчётом M5.0D. **В Part 1 поэтому используется статическое изображение из медиатеки (attachment ID 75)** — оно рендерится без нормализатора (статический `kadence/image` печатает `<img … />`, `ASTRA_M5_0D` §4).
 
 ### 2.4 Что возвращает `get_the_ID()` и что использует Dynamic Content — сводно
 
@@ -74,7 +79,7 @@
 **Двухчастный изолированный тест (рекомендуется):**
 
 - **Part 1 — черновая `page`** «M5.2B — Hero Test (Moscow context)» (draft):
-  `_kad_post_layout=fullwidth`, `_kad_post_title=hide`; внутри — Hero-композиция §4.1 FINAL с **явным `source="13"`** у всех динамических привязок. Проверяет: Row Layout + 2 колонки, пропорции 1240/54-46/gutter/padding, типографику, адаптив 1440/768/390, динамический H1 (`post|post_title` + before), поведение intro (пусто → блока нет), кнопки/чипы, редактирование в UI. **Dynamic Image в Part 1 не проверяется** (ожидаемо не работает — §2.3).
+  `_kad_post_layout=fullwidth`, `_kad_post_title=hide`; внутри — Hero-композиция §4.1 FINAL с **явным `source="13"`** у текстовых динамических привязок и со **статическим изображением (attachment 75)** вместо Dynamic Image. Проверяет: Row Layout + 2 колонки, пропорции 1240/54-46/gutter/padding, типографику, адаптив 1440/768/390, динамический H1 (`post|post_title` + before), поведение intro (пусто → блока нет), кнопки/чипы, редактирование в UI. **Dynamic Image в Part 1 отсутствует** (заменён статическим изображением — §2.3, §4).
 - **Part 2 — черновая запись `yc_city`** «M5.2B — Hero Image Test (draft)» (draft, не публикуется): в `post_content` — только hero-image блок (`kadence/image` Dynamic) с `source="13"` (либо `source='current'` + скопированный `city_hero_image=75`), чтобы получить истинный контекст `is_singular('yc_city')` и проверить нормализатор → подстановку `14.webp` (wp-image-75, srcset/sizes, 960×960) и пустое состояние.
 
 **Почему так:** `page` — единственный объект, где можно чисто измерить 1240/54-46 без legacy-обвязки и без правок PHP; `yc_city` — единственный контекст, где работает нормализатор Dynamic Image. Ни один из вариантов по отдельности не покрывает все пункты §1 без изменения кода/маршрутизации.
@@ -92,7 +97,8 @@
 | **H1** | `kadence/advancedheading` level 1, `kadenceDynamic.content { enable:true, field:"post|post_title", before:"Работа курьером в Яндекс Еде — ", shouldReplace:1 }` | `"13"` (в спане `data-source="13"`) | **«Работа курьером в Яндекс Еде — Москва»** | динамический H1 + источник `post|post_title` (решение §1 FINAL п.4) + `before` |
 | **Вводный текст** | `kadence/dynamichtml { field:"post|post_custom_field", metaField:"acf_meta|city_intro" }` | `"13"` (атрибут `source` блока) | **пусто → блок не выводится** (у Москвы `city_intro` пуст) | поведение пустого ACF-поля (нет пустого контейнера) |
 | **Вводный текст — fallback** (опц.) | `advancedheading` (`htmlTag:"p"`), Replacement `acf_meta|city_intro`, `fallback:"M5.2B FALLBACK"` | `"13"` | текст **«M5.2B FALLBACK»** | ветка `fallback` при пустом ACF (код: 2917-2923) |
-| **Hero-image** | `kadence/image` Dynamic `kadenceDynamic.url { enable:true, field:"post|post_custom_field", para:"acf_meta|city_hero_image" }` | `"13"` | `<img … src="…/2026/12/14.webp" … class="kb-img wp-image-75" width="960" height="960" srcset=…>` | Dynamic Image + нормализатор (только Part 2, `yc_city`) |
+| **Hero-image (Part 1 — статическое)** | `kadence/image` **без динамики**: `id:75`, `sizeSlug:"large"`, `align:"center"`, `imgMaxWidth:420`, `imgMaxWidthTablet:305`, `imgMaxWidthMobile:260`, `borderRadius:["28"×4]` | — (не используется) | `<img … src="…/2026/12/14.webp" … class="kb-img wp-image-75" width="960" height="960" srcset=…>` | статическое изображение из медиатеки на `page` (работает без нормализатора), размеры 420/305/260, радиус 28, вторая колонка |
+| **Hero-image (Part 2 — Dynamic)** | `kadence/image` Dynamic `kadenceDynamic.url { enable:true, field:"post|post_custom_field", para:"acf_meta|city_hero_image" }` | `"13"` | то же изображение `14.webp` (wp-image-75, 960×960, srcset) | Dynamic Image + нормализатор (только контекст `yc_city`) |
 | **Eyebrow (пилюля)** | `kadence/singlebtn` (без ссылки) `kadenceDynamic.content { field:"post|post_title", before:"Партнёрский проект · " }` | `"13"` | **«Партнёрский проект · Москва»** | `post|post_title` на `singlebtn` (вторая точка проверки; необязательно для PASS ядра) |
 
 **Почему H1 в тесте = `post|post_title`, а не `h1_title`:**
@@ -134,20 +140,20 @@ kadence/rowlayout { columns:2, colLayout:"equal", columnsUnlocked:true, firstCol
 │  ├─ core/buttons → core/button (без URL)   background #fff1b8, radius 99, padding 8/13, 14px/600  ← «3 формата: пеший, вело, авто»
 │  └─ kadence/advancedbtn { hAlign:"left", gap:["16","16","16"], orientation:["row","row","column"],
 │         margin:[{desk:["20","0","0","0"], tablet:["20","0","0","0"], mobile:["18","0","0","0"]}] }
-│     ├─ kadence/singlebtn { link:"#", background:"#ffda31", color:"#1d211f", padding:["18","23","18","23"],
+│     ├─ kadence/singlebtn { (без link — визуальная кнопка, рендер <span class="… kb-button …">),
+│     │     background:"#ffda31", color:"#1d211f", padding:["18","23","18","23"],
 │     │     mobilePadding:["16","23","16","23"], borderRadius:["15"×4], typography 16px/600 }  ← «Рассчитать доход»
-│     └─ kadence/singlebtn { link:"#", background:"#ffffff", borderStyle:"solid", border:"1px #dbded5",
+│     └─ kadence/singlebtn { (без link), background:"#ffffff", borderStyle:"solid", border:"1px #dbded5",
 │           color:"#1d211f", padding/radius как выше }                                        ← «Как стать курьером»
 └─ kadence/column { id:2, kbVersion:2, verticalAlignment:"middle" }
-   └─ kadence/image { sizeSlug:"large", align:"center", imgMaxWidth:420, imgMaxWidthTablet:305,
-         imgMaxWidthMobile:260, borderRadius:["28"×4],
-         kadenceDynamic.url:{ enable:true, field:"post|post_custom_field", para:"acf_meta|city_hero_image",
-            source:"13" } }   ← в Part 1 НЕ проверяется (нет нормализатора); допустим placeholder
+   └─ kadence/image { id:75, sizeSlug:"large", align:"center", imgMaxWidth:420, imgMaxWidthTablet:305,
+         imgMaxWidthMobile:260, borderRadius:["28"×4] }   ← СТАТИЧЕСКОЕ изображение (медиатека, 14.webp), без динамики
 ```
 
 **Примечания к Part 1:**
 - `[yk_city_breadcrumbs]` **исключить** из Part 1 (это `page`, не город; в FINAL вернётся на этапе D).
-- Ссылки кнопок — `#` (якорей `#calc`/`#steps` на тестовой странице нет).
+- **Изображение — статическое (attachment 75):** `kadence/image` **без** `kadenceDynamic`; рендерится `<img … class="kb-img wp-image-75" width="960" height="960" srcset=…>` (файл `2026/12/14.webp`); нормализатор не требуется; `ajax-loader.gif` и «пустых `<figure>`» в Part 1 быть не должно.
+- **Кнопки — без ссылок:** у `singlebtn` атрибут `link` не задаётся; при пустом `link` блок печатает `<span class="kb-button kt-button button kb-btn{uniqueID} …">` вместо `<a>` (`class-kadence-blocks-singlebtn-block.php:527`), оформление (фон/паддинги/радиус/типографика) сохраняется; фиктивных `href="#"` нет. Ссылки `#calc`/`#steps` вернутся в реальном шаблоне на этапе D.
 - `_kad_post_layout=fullwidth` — иначе контент-область Kadence (1290/1178) обрежет 1240; `_kad_post_title=hide` — иначе тема выведет **второй `<h1>`** (название страницы).
 - `bgColor:"#faf9f5"` как в FINAL; вне 1240 фон белый (принятое отличие, FINAL §3.2).
 - Ширина контента на странице проверяется как 1240 (как в M5.1.7, page 137).
@@ -182,9 +188,9 @@ kadence/image { uniqueID, sizeSlug:"large", align:"center",
 | Выравнивание | `verticalAlignment:"middle"` | Row Layout → «Выравнивание» |
 | H1 | 62 / 36 / 35; lh 1.1em; ls −0.047em; `topMargin:0`, `bottomMargin:22`; `#1d211f`; Onest | Advanced Text |
 | Лид (при наличии) | 21 / 18 / 17; `#454944`; lh 1.48; `maxWidth:620` | Advanced Text (`htmlTag:"p"`) |
-| Кнопки | padding 18/23 (mobile 16/23), radius 15, 16px/600; жёлтая `#ffda31` + белая с рамкой `#dbded5`; `orientation:["row","row","column"]` | Advanced Buttons → Single Button |
+| Кнопки | padding 18/23 (mobile 16/23), radius 15, 16px/600; жёлтая `#ffda31` + белая с рамкой `#dbded5`; `orientation:["row","row","column"]`; **`link` не задаётся** (визуальные кнопки; блок печатает `<span>`) | Advanced Buttons → Single Button (поле «Ссылка» — пустое) |
 | Пилюли (eyebrow/чип) | фон `#fff1b8`, radius 99, padding 8/13, 14px/600, ls −0.012em | Single Button (без ссылки) / core/button без URL |
-| Изображение | `imgMaxWidth` 420 / 305 / 260; `align:"center"`; `borderRadius:[28×4]` | Advanced Image |
+| Изображение (Part 1) | **статическое из медиатеки: вложение 75** (`14.webp`, 960×960); `sizeSlug:"large"`; `imgMaxWidth` 420 / 305 / 260; `align:"center"`; `borderRadius:[28×4]` | Advanced Image → «Выбрать изображение» → «Размер изображения» / «Максимальная ширина» / «Радиус границ» |
 | Фон секции | `#faf9f5` | Row Layout → «Фон» |
 
 **Что владелец меняет сам (проверяется в B):** ширины колонок, gutter по устройствам, padding, радиус, размеры/цвета текста, `maxWidth` заголовка, изображение (медиатека) и его размер, тексты и ссылки кнопок, фон секции.
@@ -216,9 +222,10 @@ kadence/image { uniqueID, sizeSlug:"large", align:"center",
 | Вводный текст (пустой) | HTML | **нет** блока/`<p>` от `dynamichtml` (пустой ACF → пустая строка) |
 | Fallback (если добавлен) | HTML | текст `M5.2B FALLBACK` в абзаце |
 | Eyebrow (если добавлен) | HTML | «Партнёрский проект · Москва» |
-| Кнопки/чип | HTML/визуально | 2 кнопки (жёлтая, белая с рамкой), чип-пилюля; на 390 — в столбик |
+| Статическое изображение (Part 1) | HTML + computed (UI-панель Advanced Image) | во **второй колонке**; `<img … src="…/2026/12/14.webp" … class="kb-img wp-image-75" width="960" height="960" srcset=…>`; отображается **420×420 / 305×305 / 260×260** (1440/768/390); `border-radius: 28px`; **нет `ajax-loader.gif`**; битых изображений — 0; пустых `<figure>` — 0 |
+| Кнопки/чип | HTML/визуально | 2 кнопки: `<span class="kb-button …">` **без `href`** (не `<a href="#">`), жёлтая `#ffda31` и белая с рамкой `#dbded5`, padding/радиус как в §5; чип-пилюля; на 390 — кнопки в столбик |
 | Редактор | Gutenberg | 0 невалидных блоков; динамические привязки сохраняются после сохранения и переоткрытия; `POST /wp/v2/pages/<id>` → 200 |
-| Правки в UI | панели блоков | изменить `maxWidth` 1240→1200, gutter 62→40, ширину колонок, размер H1, `imgMaxWidth` → значения меняются на фронте; вернуть исходные |
+| Правки в UI | панели блоков | изменить `maxWidth` 1240→1200, gutter 62→40, ширину колонок, размер H1, `imgMaxWidth` 420→360 и «Радиус границ» 28→24 у изображения (панель Advanced Image: «Размер изображения» / «Максимальная ширина» / «Радиус») → значения меняются на фронте; вернуть исходные |
 
 ### 7.2 Ожидаемые значения и способ проверки (Part 2, черновой `yc_city`)
 
@@ -234,7 +241,7 @@ kadence/image { uniqueID, sizeSlug:"large", align:"center",
 2. Создать черновую страницу Part 1 (draft), задать `_kad_post_layout=fullwidth`, `_kad_post_title=hide`.
 3. Собрать Hero в Gutenberg (администратор), сохранить, переоткрыть (проверка валидности и сохранности привязок).
 4. Замеры 1440 / 768 / 390 (Playwright/DevTools): ширины, gutter, шрифты, изображение, overflow.
-5. Проверка редактируемости: изменить 3–4 параметра в UI → замерить → вернуть.
+5. Проверка редактируемости: изменить 3–4 параметра в UI (в т.ч. параметры статического изображения: размер/ширина/радиус) → замерить → вернуть.
 6. Part 2: создать черновой `yc_city`, добавить блок в `post_content`, открыть предпросмотр под администратором, проверить HTML изображения.
 7. Снять «после»-состояние, сверить с «до» (Element 128/137/города/настройки не изменились).
 8. Отчёт `ASTRA_M5_2_B_PRACTICAL_TEST_REPORT.md` (новый) + откат/удаление черновиков (по решению владельца — удалить сразу после фиксации результатов).
@@ -267,7 +274,9 @@ kadence/image { uniqueID, sizeSlug:"large", align:"center",
 2. Замеры 1440: контейнер 1240, колонки 54/46 (±1–2 px), gutter 62, padding 43, H1 62, `margin-top` H1 = 0.
 3. Замеры 768: `inherit`, 2 колонки, gutter 36, padding 36, H1 36.
 4. Замеры 390: 1 колонка, gutter 18/20, padding 28, H1 35, кнопки в столбик.
-5. Overflow = 0 на всех трёх ширинах; 0 битых изображений; один `<h1>`.
+5. Overflow = 0 на всех трёх ширинах; 0 битых изображений; **`ajax-loader.gif` отсутствует**; один `<h1>`.
+5.1. **Статическое изображение (Part 1):** attachment **75** (`2026/12/14.webp`, `wp-image-75`, `width/height 960`), **вторая колонка**, размеры **420×420 / 305×305 / 260×260** на 1440/768/390, `border-radius: 28px`; параметры меняются через UI (выбор изображения, «Размер изображения», «Максимальная ширина», «Радиус границ»).
+5.2. **Кнопки (Part 1):** `<span class="kb-button …">` **без `href`** (никаких `<a href="#">`); оформление сохранено (жёлтая `#ffda31` / белая с рамкой `#dbded5`, padding 18/23, радиус 15, 16px/600); на 390 — в столбик.
 6. Динамический H1: **«Работа курьером в Яндекс Еде — Москва»**, без `dynamic text placeholder`.
 7. `dynamichtml` с пустым `city_intro` → **блока нет** (нет пустого контейнера/абзаца).
 8. Редактируемость: 3–4 параметра меняются через UI и отражаются на фронте; привязки сохраняются после сохранения и переоткрытия; `POST /wp/v2/pages/<id>` → 200.
@@ -288,7 +297,9 @@ kadence/image { uniqueID, sizeSlug:"large", align:"center",
 
 | # | Риск / механика | Статус | Как обрабатывать в B |
 |---:|---|---|---|
-| 1 | **Dynamic Image на `page` не работает** (нормализатор только `yc_city`) | **CONFIRMED** по коду | Part 1 не считает это ошибкой; проверка — Part 2 (или перенос на D) |
+| 1 | **Dynamic Image на `page` не работает** (нормализатор только `yc_city`) | **CONFIRMED** по коду | В Part 1 **не используется** — вместо неё статическое изображение (attachment 75); Dynamic Image — только Part 2 (или перенос на D) |
+| 1.1 | Статическое `kadence/image` на `page` (без нормализатора) | **CONFIRMED** (`ASTRA_M5_0D` §4: статический блок печатает `<img … />`, нормализатор его не затрагивает) | Основной вариант изображения в Part 1 (замеры 420/305/260, радиус 28) |
+| 1.2 | `singlebtn` без `link` — визуальная кнопка без ссылки | **CONFIRMED** по коду (`singlebtn-block.php:527`: пустой `link` → тег `span`, классы кнопки сохраняются) | Кнопки Part 1 без фиктивных `#`; проверить визуально, что оформление не изменилось |
 | 2 | `source="13"` в Advanced Text (Replacement): запись `data-source` в спан и подстановка | **CONFIRMED** по коду (JS-генерация + PHP-разбор), на фронте **не проверялось** | Основная проверка B (H1) |
 | 3 | `source="13"` у `dynamichtml` (атрибут `source`) | **CONFIRMED** по коду (`dynamichtml-block.php:572, 610`) | Проверка на пустом `city_intro` (отсутствие вывода) |
 | 4 | `source="13"` у `kadence/image` | **CONFIRMED** по коду (`854-855`), на фронте **не проверялось** | Part 2 |
