@@ -1,0 +1,62 @@
+﻿[
+    {
+        "file":  "element-128-after-e7f.html",
+        "bytes":  122961,
+        "sha256":  "2ac40b851a138c3531165d164bf5e8017d7be252f4f8a74b55d1afee4b28e8c4",
+        "origin":  "DB: Element 128 post_content after E7-F"
+    },
+    {
+        "file":  "element-128-local-after-e7f.html",
+        "bytes":  11583,
+        "sha256":  "8f628b4a63c35cc8d927d0dbecfc8b6ae0a68719347493df3421110b2262155c",
+        "origin":  "DB: Element 128 Local section after E7-F"
+    },
+    {
+        "file":  "ASTRA_M5_2_E7_F_LOCAL_NOTICE_MOBILE_FIX_REPORT.md",
+        "bytes":  13188,
+        "sha256":  "125794c6123d343ac1fc449f96ca27de4f4f30c5477ccf4d99a0776ed1d86aea",
+        "origin":  "report E7-F (Referens copy)"
+    },
+    {
+        "file":  "e7f-notice_1440.png",
+        "bytes":  4310,
+        "sha256":  "17e8f4f21c291cef8d22f390747fa576840cdae42c3302c1a5c6c25a5aa861bd",
+        "origin":  "_screenshots_astra_m5_2_e7f_20261226/notice_1440.png"
+    },
+    {
+        "file":  "e7f-notice_768.png",
+        "bytes":  4419,
+        "sha256":  "7e5087a8c5db13ad6f6d46bb23e3665b8c65ee835702d228eedb9e8ee8c00e02",
+        "origin":  "_screenshots_astra_m5_2_e7f_20261226/notice_768.png"
+    },
+    {
+        "file":  "e7f-notice_390.png",
+        "bytes":  4405,
+        "sha256":  "852476f95434d99ead4dbedb40abaabf953e7a0cd93ec5db98f5fc33941e4a04",
+        "origin":  "_screenshots_astra_m5_2_e7f_20261226/notice_390.png"
+    },
+    {
+        "file":  "e7f-notice_360.png",
+        "bytes":  4469,
+        "sha256":  "5d7cebec8597ca47b33da9815b4f58f2f00f3d671fd151e28403ae838daecebe",
+        "origin":  "_screenshots_astra_m5_2_e7f_20261226/notice_360.png"
+    },
+    {
+        "file":  "e7f-local_390.png",
+        "bytes":  87561,
+        "sha256":  "19bbc9992633c912b0bce54b03489d732e5b6fca01a406ce55bc2230c35e7bff",
+        "origin":  "_screenshots_astra_m5_2_e7f_20261226/local_390.png"
+    },
+    {
+        "file":  "e7f-local_1440.png",
+        "bytes":  457775,
+        "sha256":  "dbdfb2d4e2ef79d5f8ee86b54de6f1e004c7248dae7b21537d40dcb7cb8a6ea5",
+        "origin":  "_screenshots_astra_m5_2_e7f_20261226/local_1440.png"
+    },
+    {
+        "file":  "e7f-full-moscow-390.png",
+        "bytes":  923242,
+        "sha256":  "4efd068f18b3e31edacc0872cf3a41fd72200e7267d55193fa9111969dcbd5e0",
+        "origin":  "_screenshots_astra_m5_2_e7f_20261226/full-moscow-390.png"
+    }
+]
