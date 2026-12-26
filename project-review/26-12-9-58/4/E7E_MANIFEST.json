@@ -1,0 +1,75 @@
+﻿[
+    {
+        "file":  "ASTRA_M5_2_E7_E_FULL_PAGE_QA_REPORT.md",
+        "bytes":  22541,
+        "sha256":  "7c99a2c82fb904e1f8db6975349496f982a6eb7bbdc43f50fa67af2caf062993",
+        "origin":  "report E7-E copy (Referens/ASTRA_M5_2_E7_E_FULL_PAGE_QA_REPORT.md)"
+    },
+    {
+        "file":  "city-local.css",
+        "bytes":  3905,
+        "sha256":  "b565826e94b676d90f1581bfa28c690530d0604577049825e5b2e96bc788ccf8",
+        "origin":  "wp-content/themes/kadence-child/assets/css/city-local.css"
+    },
+    {
+        "file":  "e7d-local_1440.png",
+        "bytes":  456925,
+        "sha256":  "37f704fe80c051cbaedc20ad3489a2972757a150bfeabb8f6f85f04f9055873b",
+        "origin":  "_screenshots_astra_m5_2_e7d_20261226/local_1440.png"
+    },
+    {
+        "file":  "e7d-local_390.png",
+        "bytes":  84893,
+        "sha256":  "39dadfd273263ae5ca2dd24dd3da0981e5c04885a28c03f6c6f95f6103292c0f",
+        "origin":  "_screenshots_astra_m5_2_e7d_20261226/local_390.png"
+    },
+    {
+        "file":  "e7d-local_768.png",
+        "bytes":  301100,
+        "sha256":  "06955fe46dc3f15a11fb907301d02fc26fc0a4ce4e1751afbeefd8ef60d92684",
+        "origin":  "_screenshots_astra_m5_2_e7d_20261226/local_768.png"
+    },
+    {
+        "file":  "e7d-local_notice_1440.png",
+        "bytes":  4242,
+        "sha256":  "390f0165e74a4f7b75b65002792dc4a772c9aa0ac7e1e59042ebade2233dddb6",
+        "origin":  "_screenshots_astra_m5_2_e7d_20261226/local_notice_1440.png"
+    },
+    {
+        "file":  "element-128-after-e7d.html",
+        "bytes":  122904,
+        "sha256":  "87d5e0b04390aa664a4aeb10fe543caf3a93a8606926ff8bf7bfe4c6a465694a",
+        "origin":  "DB: wp_posts ID 128 post_content (экспорт E7-E)"
+    },
+    {
+        "file":  "element-128-local-after-e7d.html",
+        "bytes":  11526,
+        "sha256":  "12692549fa21c62ed4ac1532d768653ff8b259a01feae730ae900230340975ce",
+        "origin":  "DB: Element 128, секция Local (128_e7d101-01)"
+    },
+    {
+        "file":  "full-moscow-1440.png",
+        "bytes":  1381169,
+        "sha256":  "f5eced78e81fcdbdbe400346a8bf7f60183e01c87a4c396a5f4bb444e5b91243",
+        "origin":  "_screenshots_astra_m5_2_e7e_20261226/full-moscow-1440.png"
+    },
+    {
+        "file":  "full-moscow-390.png",
+        "bytes":  935581,
+        "sha256":  "a6e63469cdf1001afa686a9b848aed3bcb60ebbfd8c92efda0ceaec916ed60af",
+        "origin":  "_screenshots_astra_m5_2_e7e_20261226/full-moscow-390.png"
+    },
+    {
+        "file":  "full-moscow-768.png",
+        "bytes":  928373,
+        "sha256":  "fae11ed4839fba60f9a29ddc4ad176010c9290e557d4a5da8c21bb65f40d2628",
+        "origin":  "_screenshots_astra_m5_2_e7e_20261226/full-moscow-768.png"
+    },
+    {
+        "file":  "template-tags.php",
+        "bytes":  20820,
+        "sha256":  "42430fe099ff281f702d722ed42627619e78e8c6ac5344bf297ccd7bb394debb",
+        "origin":  "wp-content/themes/kadence-child/inc/template-tags.php"
+    }
+]
+
