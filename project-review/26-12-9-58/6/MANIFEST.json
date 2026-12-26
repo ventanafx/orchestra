@@ -1,0 +1,52 @@
+﻿[
+    {
+        "file":  "acf-schema.php",
+        "bytes":  34281,
+        "sha256":  "38d8b8522183827fb4cdf70cff2c0e9a52f87b96ea20d771fcf02f6fed2393ca"
+    },
+    {
+        "file":  "astra-city-blocks.css",
+        "bytes":  8897,
+        "sha256":  "77c2f669ad966eab0b539822a5540539b28631f83fd347944c447f4c467b022c"
+    },
+    {
+        "file":  "astra-city.css",
+        "bytes":  28021,
+        "sha256":  "8e9fe598c10e0c6b2ed3ceabaf690d352fe2108ee234f450506f893fc20b88b4"
+    },
+    {
+        "file":  "ASTRA_M5_2_CITY_COMPONENT_MAP_FINAL.md",
+        "bytes":  82835,
+        "sha256":  "6dd8aba7e5fa9152ff361e1ee32d841b2b0d9cb5f6d2a80e9e98175bab4bf36a"
+    },
+    {
+        "file":  "element-128-faq-current.html",
+        "bytes":  5839,
+        "sha256":  "b5da4dfbae167dbfe7e883433bbfa49c12683a8ffa7e73a70fe2887c336f972e"
+    },
+    {
+        "file":  "faq.php",
+        "bytes":  5026,
+        "sha256":  "e1eee46734c58fe8ba13e358dadcf5962435c0dabcd75b74620de0aada5f1b06"
+    },
+    {
+        "file":  "main.css",
+        "bytes":  50972,
+        "sha256":  "3983615c4935d1e448672e02c98970eff4c294b58ee29f00da0601a67a5889f5"
+    },
+    {
+        "file":  "README.md",
+        "bytes":  6501,
+        "sha256":  "c77e09e8e75a479ce9c3922cc49d2b63c41fd89104e34498f10df0fd482404da"
+    },
+    {
+        "file":  "sections.php",
+        "bytes":  11810,
+        "sha256":  "861894711ed07d8b6b072be4069f87f545a394c47d25e96878d1c95900748647"
+    },
+    {
+        "file":  "template-tags.php",
+        "bytes":  20820,
+        "sha256":  "42430fe099ff281f702d722ed42627619e78e8c6ac5344bf297ccd7bb394debb"
+    }
+]
