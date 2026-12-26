@@ -1,0 +1,1033 @@
+{
+    "captured_at": "2026-12-26 19:37:21",
+    "element_faq": {
+        "present": true,
+        "types": {
+            "core/heading": 1,
+            "core/details": 8,
+            "core/paragraph": 8
+        },
+        "questions": [
+            "Это официальный сайт Яндекса?",
+            "Какие требования к смартфону?",
+            "Сколько весит заказ?",
+            "Где посмотреть отчёты о доходе?",
+            "Есть ли бонус за приглашение новичков?",
+            "Есть ли страхование на слотах?",
+            "Сколько можно заработать курьером?",
+            "С какого возраста можно стать курьером в Москве?"
+        ],
+        "count": 8,
+        "has_conditional": "NO",
+        "attrs": [
+            "className",
+            "layout",
+            "anchor"
+        ]
+    },
+    "common_faq": [
+        {
+            "q": "Это официальный сайт Яндекса?",
+            "a": "Нет. Это независимый информационный проект о работе курьером: мы не являемся официальным сайтом Яндекса и не оформляем приём на работу. Если читатель регистрируется по партнёрской ссылке, проект получает партнёрское вознаграждение; сама регистрация проходит на стороне партнёрской программы."
+        },
+        {
+            "q": "Какие требования к смартфону?",
+            "a": "На официальной странице сервиса приведена инструкция для доставок со смартфоном на iOS: нужно скачать приложение Яндекс Про из App Store и следовать инструкции. Минимальные версии ОС и требования к устройствам в проверенных материалах не указаны — уточняйте их в правилах сервиса и при оформлении."
+        },
+        {
+            "q": "Сколько весит заказ?",
+            "a": "По стандартам сервиса для курьеров 18+ на пешем формате, велосипеде или электровелосипеде действуют нормы нагрузки: женщинам — до 10 кг, мужчинам — до 15 кг. Для автокурьеров в стандартах сервиса указаны отдельные нормы."
+        },
+        {
+            "q": "Где посмотреть отчёты о доходе?",
+            "a": "Ежедневный отчёт по слотам — в приложении Яндекс Про: Главная → Деньги → Доход. Ежемесячный краткий отчёт приходит только самозанятым курьерам-партнёрам на e-mail."
+        },
+        {
+            "q": "Есть ли бонус за приглашение новичков?",
+            "a": "Да, на официальной странице сервиса указано, что можно получать денежные бонусы за приглашение новичков. Размер и условия в этом материале не приведены — смотрите их на странице программы. В калькуляторе реферальная составляющая учитывается отдельно от базового расчёта: расчёт ориентировочный и не означает, что бонус будет начислен."
+        },
+        {
+            "q": "Есть ли страхование на слотах?",
+            "a": "Да: по официальной странице сервиса и статье базы знаний возмещение можно получить при серьёзных травмах, полученных во время слота (тяжкий вред здоровью, переломы). Не покрываются травмы в состоянии опьянения и нанесённые себе самому. Для выплаты нужны справка о травме и обращение в поддержку; решение обычно принимается в течение 2 недель после получения всех документов. Точный список документов и детали условий — у страховой организации."
+        },
+        {
+            "q": "Сколько можно заработать курьером?",
+            "a": "Одной суммы «для всех» нет: доход зависит от формата, количества часов и других условий работы. Прикинуть порядок суммы можно в калькуляторе на этой странице — он считает по выбранным параметрам. Усреднённые цифры мы не публикуем: результат расчёта не гарантирует фактический доход."
+        }
+    ],
+    "cities": [
+        {
+            "ID": 13,
+            "slug": "moskva",
+            "local_faq_question_1": {
+                "has": "YES",
+                "len": 0,
+                "val": ""
+            },
+            "local_faq_answer_1": {
+                "has": "YES",
+                "len": 0,
+                "val": ""
+            },
+            "local_faq_question_2": {
+                "has": "YES",
+                "len": 0,
+                "val": ""
+            },
+            "local_faq_answer_2": {
+                "has": "YES",
+                "len": 0,
+                "val": ""
+            },
+            "local_faq_question_3": {
+                "has": "YES",
+                "len": 0,
+                "val": ""
+            },
+            "local_faq_answer_3": {
+                "has": "YES",
+                "len": 0,
+                "val": ""
+            },
+            "section_faq": {
+                "has": "YES",
+                "len": 1,
+                "val": "1"
+            },
+            "section_local": {
+                "has": "YES",
+                "len": 1,
+                "val": "1"
+            },
+            "php_has_faq": "YES",
+            "php_local_pairs": 0,
+            "php_section_faq_on": "ON"
+        },
+        {
+            "ID": 14,
+            "slug": "sankt-peterburg",
+            "local_faq_question_1": {
+                "has": "NO",
+                "len": null,
+                "val": null
+            },
+            "local_faq_answer_1": {
+                "has": "NO",
+                "len": null,
+                "val": null
+            },
+            "local_faq_question_2": {
+                "has": "NO",
+                "len": null,
+                "val": null
+            },
+            "local_faq_answer_2": {
+                "has": "NO",
+                "len": null,
+                "val": null
+            },
+            "local_faq_question_3": {
+                "has": "NO",
+                "len": null,
+                "val": null
+            },
+            "local_faq_answer_3": {
+                "has": "NO",
+                "len": null,
+                "val": null
+            },
+            "section_faq": {
+                "has": "NO",
+                "len": null,
+                "val": null
+            },
+            "section_local": {
+                "has": "YES",
+                "len": 1,
+                "val": "1"
+            },
+            "php_has_faq": "YES",
+            "php_local_pairs": 0,
+            "php_section_faq_on": "ON"
+        },
+        {
+            "ID": 15,
+            "slug": "krasnodar",
+            "local_faq_question_1": {
+                "has": "NO",
+                "len": null,
+                "val": null
+            },
+            "local_faq_answer_1": {
+                "has": "NO",
+                "len": null,
+                "val": null
+            },
+            "local_faq_question_2": {
+                "has": "NO",
+                "len": null,
+                "val": null
+            },
+            "local_faq_answer_2": {
+                "has": "NO",
+                "len": null,
+                "val": null
+            },
+            "local_faq_question_3": {
+                "has": "NO",
+                "len": null,
+                "val": null
+            },
+            "local_faq_answer_3": {
+                "has": "NO",
+                "len": null,
+                "val": null
+            },
+            "section_faq": {
+                "has": "NO",
+                "len": null,
+                "val": null
+            },
+            "section_local": {
+                "has": "YES",
+                "len": 1,
+                "val": "1"
+            },
+            "php_has_faq": "YES",
+            "php_local_pairs": 0,
+            "php_section_faq_on": "ON"
+        },
+        {
+            "ID": 16,
+            "slug": "ekaterinburg",
+            "local_faq_question_1": {
+                "has": "NO",
+                "len": null,
+                "val": null
+            },
+            "local_faq_answer_1": {
+                "has": "NO",
+                "len": null,
+                "val": null
+            },
+            "local_faq_question_2": {
+                "has": "NO",
+                "len": null,
+                "val": null
+            },
+            "local_faq_answer_2": {
+                "has": "NO",
+                "len": null,
+                "val": null
+            },
+            "local_faq_question_3": {
+                "has": "NO",
+                "len": null,
+                "val": null
+            },
+            "local_faq_answer_3": {
+                "has": "NO",
+                "len": null,
+                "val": null
+            },
+            "section_faq": {
+                "has": "NO",
+                "len": null,
+                "val": null
+            },
+            "section_local": {
+                "has": "YES",
+                "len": 1,
+                "val": "1"
+            },
+            "php_has_faq": "YES",
+            "php_local_pairs": 0,
+            "php_section_faq_on": "ON"
+        },
+        {
+            "ID": 17,
+            "slug": "novosibirsk",
+            "local_faq_question_1": {
+                "has": "NO",
+                "len": null,
+                "val": null
+            },
+            "local_faq_answer_1": {
+                "has": "NO",
+                "len": null,
+                "val": null
+            },
+            "local_faq_question_2": {
+                "has": "NO",
+                "len": null,
+                "val": null
+            },
+            "local_faq_answer_2": {
+                "has": "NO",
+                "len": null,
+                "val": null
+            },
+            "local_faq_question_3": {
+                "has": "NO",
+                "len": null,
+                "val": null
+            },
+            "local_faq_answer_3": {
+                "has": "NO",
+                "len": null,
+                "val": null
+            },
+            "section_faq": {
+                "has": "NO",
+                "len": null,
+                "val": null
+            },
+            "section_local": {
+                "has": "YES",
+                "len": 1,
+                "val": "1"
+            },
+            "php_has_faq": "YES",
+            "php_local_pairs": 0,
+            "php_section_faq_on": "ON"
+        },
+        {
+            "ID": 18,
+            "slug": "nizhniy-novgorod",
+            "local_faq_question_1": {
+                "has": "NO",
+                "len": null,
+                "val": null
+            },
+            "local_faq_answer_1": {
+                "has": "NO",
+                "len": null,
+                "val": null
+            },
+            "local_faq_question_2": {
+                "has": "NO",
+                "len": null,
+                "val": null
+            },
+            "local_faq_answer_2": {
+                "has": "NO",
+                "len": null,
+                "val": null
+            },
+            "local_faq_question_3": {
+                "has": "NO",
+                "len": null,
+                "val": null
+            },
+            "local_faq_answer_3": {
+                "has": "NO",
+                "len": null,
+                "val": null
+            },
+            "section_faq": {
+                "has": "NO",
+                "len": null,
+                "val": null
+            },
+            "section_local": {
+                "has": "YES",
+                "len": 1,
+                "val": "1"
+            },
+            "php_has_faq": "YES",
+            "php_local_pairs": 0,
+            "php_section_faq_on": "ON"
+        },
+        {
+            "ID": 19,
+            "slug": "kazan",
+            "local_faq_question_1": {
+                "has": "NO",
+                "len": null,
+                "val": null
+            },
+            "local_faq_answer_1": {
+                "has": "NO",
+                "len": null,
+                "val": null
+            },
+            "local_faq_question_2": {
+                "has": "NO",
+                "len": null,
+                "val": null
+            },
+            "local_faq_answer_2": {
+                "has": "NO",
+                "len": null,
+                "val": null
+            },
+            "local_faq_question_3": {
+                "has": "NO",
+                "len": null,
+                "val": null
+            },
+            "local_faq_answer_3": {
+                "has": "NO",
+                "len": null,
+                "val": null
+            },
+            "section_faq": {
+                "has": "NO",
+                "len": null,
+                "val": null
+            },
+            "section_local": {
+                "has": "YES",
+                "len": 1,
+                "val": "1"
+            },
+            "php_has_faq": "YES",
+            "php_local_pairs": 0,
+            "php_section_faq_on": "ON"
+        },
+        {
+            "ID": 20,
+            "slug": "samara",
+            "local_faq_question_1": {
+                "has": "NO",
+                "len": null,
+                "val": null
+            },
+            "local_faq_answer_1": {
+                "has": "NO",
+                "len": null,
+                "val": null
+            },
+            "local_faq_question_2": {
+                "has": "NO",
+                "len": null,
+                "val": null
+            },
+            "local_faq_answer_2": {
+                "has": "NO",
+                "len": null,
+                "val": null
+            },
+            "local_faq_question_3": {
+                "has": "NO",
+                "len": null,
+                "val": null
+            },
+            "local_faq_answer_3": {
+                "has": "NO",
+                "len": null,
+                "val": null
+            },
+            "section_faq": {
+                "has": "NO",
+                "len": null,
+                "val": null
+            },
+            "section_local": {
+                "has": "YES",
+                "len": 1,
+                "val": "1"
+            },
+            "php_has_faq": "YES",
+            "php_local_pairs": 0,
+            "php_section_faq_on": "ON"
+        },
+        {
+            "ID": 21,
+            "slug": "chelyabinsk",
+            "local_faq_question_1": {
+                "has": "NO",
+                "len": null,
+                "val": null
+            },
+            "local_faq_answer_1": {
+                "has": "NO",
+                "len": null,
+                "val": null
+            },
+            "local_faq_question_2": {
+                "has": "NO",
+                "len": null,
+                "val": null
+            },
+            "local_faq_answer_2": {
+                "has": "NO",
+                "len": null,
+                "val": null
+            },
+            "local_faq_question_3": {
+                "has": "NO",
+                "len": null,
+                "val": null
+            },
+            "local_faq_answer_3": {
+                "has": "NO",
+                "len": null,
+                "val": null
+            },
+            "section_faq": {
+                "has": "NO",
+                "len": null,
+                "val": null
+            },
+            "section_local": {
+                "has": "YES",
+                "len": 1,
+                "val": "1"
+            },
+            "php_has_faq": "YES",
+            "php_local_pairs": 0,
+            "php_section_faq_on": "ON"
+        },
+        {
+            "ID": 22,
+            "slug": "rostov-na-donu",
+            "local_faq_question_1": {
+                "has": "NO",
+                "len": null,
+                "val": null
+            },
+            "local_faq_answer_1": {
+                "has": "NO",
+                "len": null,
+                "val": null
+            },
+            "local_faq_question_2": {
+                "has": "NO",
+                "len": null,
+                "val": null
+            },
+            "local_faq_answer_2": {
+                "has": "NO",
+                "len": null,
+                "val": null
+            },
+            "local_faq_question_3": {
+                "has": "NO",
+                "len": null,
+                "val": null
+            },
+            "local_faq_answer_3": {
+                "has": "NO",
+                "len": null,
+                "val": null
+            },
+            "section_faq": {
+                "has": "NO",
+                "len": null,
+                "val": null
+            },
+            "section_local": {
+                "has": "YES",
+                "len": 1,
+                "val": "1"
+            },
+            "php_has_faq": "YES",
+            "php_local_pairs": 0,
+            "php_section_faq_on": "ON"
+        },
+        {
+            "ID": 23,
+            "slug": "ufa",
+            "local_faq_question_1": {
+                "has": "NO",
+                "len": null,
+                "val": null
+            },
+            "local_faq_answer_1": {
+                "has": "NO",
+                "len": null,
+                "val": null
+            },
+            "local_faq_question_2": {
+                "has": "NO",
+                "len": null,
+                "val": null
+            },
+            "local_faq_answer_2": {
+                "has": "NO",
+                "len": null,
+                "val": null
+            },
+            "local_faq_question_3": {
+                "has": "NO",
+                "len": null,
+                "val": null
+            },
+            "local_faq_answer_3": {
+                "has": "NO",
+                "len": null,
+                "val": null
+            },
+            "section_faq": {
+                "has": "NO",
+                "len": null,
+                "val": null
+            },
+            "section_local": {
+                "has": "YES",
+                "len": 1,
+                "val": "1"
+            },
+            "php_has_faq": "YES",
+            "php_local_pairs": 0,
+            "php_section_faq_on": "ON"
+        },
+        {
+            "ID": 24,
+            "slug": "voronezh",
+            "local_faq_question_1": {
+                "has": "NO",
+                "len": null,
+                "val": null
+            },
+            "local_faq_answer_1": {
+                "has": "NO",
+                "len": null,
+                "val": null
+            },
+            "local_faq_question_2": {
+                "has": "NO",
+                "len": null,
+                "val": null
+            },
+            "local_faq_answer_2": {
+                "has": "NO",
+                "len": null,
+                "val": null
+            },
+            "local_faq_question_3": {
+                "has": "NO",
+                "len": null,
+                "val": null
+            },
+            "local_faq_answer_3": {
+                "has": "NO",
+                "len": null,
+                "val": null
+            },
+            "section_faq": {
+                "has": "NO",
+                "len": null,
+                "val": null
+            },
+            "section_local": {
+                "has": "YES",
+                "len": 1,
+                "val": "1"
+            },
+            "php_has_faq": "YES",
+            "php_local_pairs": 0,
+            "php_section_faq_on": "ON"
+        },
+        {
+            "ID": 25,
+            "slug": "volgograd",
+            "local_faq_question_1": {
+                "has": "NO",
+                "len": null,
+                "val": null
+            },
+            "local_faq_answer_1": {
+                "has": "NO",
+                "len": null,
+                "val": null
+            },
+            "local_faq_question_2": {
+                "has": "NO",
+                "len": null,
+                "val": null
+            },
+            "local_faq_answer_2": {
+                "has": "NO",
+                "len": null,
+                "val": null
+            },
+            "local_faq_question_3": {
+                "has": "NO",
+                "len": null,
+                "val": null
+            },
+            "local_faq_answer_3": {
+                "has": "NO",
+                "len": null,
+                "val": null
+            },
+            "section_faq": {
+                "has": "NO",
+                "len": null,
+                "val": null
+            },
+            "section_local": {
+                "has": "YES",
+                "len": 1,
+                "val": "1"
+            },
+            "php_has_faq": "YES",
+            "php_local_pairs": 0,
+            "php_section_faq_on": "ON"
+        },
+        {
+            "ID": 26,
+            "slug": "perm",
+            "local_faq_question_1": {
+                "has": "NO",
+                "len": null,
+                "val": null
+            },
+            "local_faq_answer_1": {
+                "has": "NO",
+                "len": null,
+                "val": null
+            },
+            "local_faq_question_2": {
+                "has": "NO",
+                "len": null,
+                "val": null
+            },
+            "local_faq_answer_2": {
+                "has": "NO",
+                "len": null,
+                "val": null
+            },
+            "local_faq_question_3": {
+                "has": "NO",
+                "len": null,
+                "val": null
+            },
+            "local_faq_answer_3": {
+                "has": "NO",
+                "len": null,
+                "val": null
+            },
+            "section_faq": {
+                "has": "NO",
+                "len": null,
+                "val": null
+            },
+            "section_local": {
+                "has": "YES",
+                "len": 1,
+                "val": "1"
+            },
+            "php_has_faq": "YES",
+            "php_local_pairs": 0,
+            "php_section_faq_on": "ON"
+        },
+        {
+            "ID": 27,
+            "slug": "krasnoyarsk",
+            "local_faq_question_1": {
+                "has": "NO",
+                "len": null,
+                "val": null
+            },
+            "local_faq_answer_1": {
+                "has": "NO",
+                "len": null,
+                "val": null
+            },
+            "local_faq_question_2": {
+                "has": "NO",
+                "len": null,
+                "val": null
+            },
+            "local_faq_answer_2": {
+                "has": "NO",
+                "len": null,
+                "val": null
+            },
+            "local_faq_question_3": {
+                "has": "NO",
+                "len": null,
+                "val": null
+            },
+            "local_faq_answer_3": {
+                "has": "NO",
+                "len": null,
+                "val": null
+            },
+            "section_faq": {
+                "has": "NO",
+                "len": null,
+                "val": null
+            },
+            "section_local": {
+                "has": "YES",
+                "len": 1,
+                "val": "1"
+            },
+            "php_has_faq": "YES",
+            "php_local_pairs": 0,
+            "php_section_faq_on": "ON"
+        },
+        {
+            "ID": 28,
+            "slug": "vladivostok",
+            "local_faq_question_1": {
+                "has": "NO",
+                "len": null,
+                "val": null
+            },
+            "local_faq_answer_1": {
+                "has": "NO",
+                "len": null,
+                "val": null
+            },
+            "local_faq_question_2": {
+                "has": "NO",
+                "len": null,
+                "val": null
+            },
+            "local_faq_answer_2": {
+                "has": "NO",
+                "len": null,
+                "val": null
+            },
+            "local_faq_question_3": {
+                "has": "NO",
+                "len": null,
+                "val": null
+            },
+            "local_faq_answer_3": {
+                "has": "NO",
+                "len": null,
+                "val": null
+            },
+            "section_faq": {
+                "has": "NO",
+                "len": null,
+                "val": null
+            },
+            "section_local": {
+                "has": "YES",
+                "len": 1,
+                "val": "1"
+            },
+            "php_has_faq": "YES",
+            "php_local_pairs": 0,
+            "php_section_faq_on": "ON"
+        },
+        {
+            "ID": 29,
+            "slug": "khabarovsk",
+            "local_faq_question_1": {
+                "has": "NO",
+                "len": null,
+                "val": null
+            },
+            "local_faq_answer_1": {
+                "has": "NO",
+                "len": null,
+                "val": null
+            },
+            "local_faq_question_2": {
+                "has": "NO",
+                "len": null,
+                "val": null
+            },
+            "local_faq_answer_2": {
+                "has": "NO",
+                "len": null,
+                "val": null
+            },
+            "local_faq_question_3": {
+                "has": "NO",
+                "len": null,
+                "val": null
+            },
+            "local_faq_answer_3": {
+                "has": "NO",
+                "len": null,
+                "val": null
+            },
+            "section_faq": {
+                "has": "NO",
+                "len": null,
+                "val": null
+            },
+            "section_local": {
+                "has": "YES",
+                "len": 1,
+                "val": "1"
+            },
+            "php_has_faq": "YES",
+            "php_local_pairs": 0,
+            "php_section_faq_on": "ON"
+        },
+        {
+            "ID": 30,
+            "slug": "tyumen",
+            "local_faq_question_1": {
+                "has": "NO",
+                "len": null,
+                "val": null
+            },
+            "local_faq_answer_1": {
+                "has": "NO",
+                "len": null,
+                "val": null
+            },
+            "local_faq_question_2": {
+                "has": "NO",
+                "len": null,
+                "val": null
+            },
+            "local_faq_answer_2": {
+                "has": "NO",
+                "len": null,
+                "val": null
+            },
+            "local_faq_question_3": {
+                "has": "NO",
+                "len": null,
+                "val": null
+            },
+            "local_faq_answer_3": {
+                "has": "NO",
+                "len": null,
+                "val": null
+            },
+            "section_faq": {
+                "has": "NO",
+                "len": null,
+                "val": null
+            },
+            "section_local": {
+                "has": "YES",
+                "len": 1,
+                "val": "1"
+            },
+            "php_has_faq": "YES",
+            "php_local_pairs": 0,
+            "php_section_faq_on": "ON"
+        },
+        {
+            "ID": 31,
+            "slug": "saratov",
+            "local_faq_question_1": {
+                "has": "NO",
+                "len": null,
+                "val": null
+            },
+            "local_faq_answer_1": {
+                "has": "NO",
+                "len": null,
+                "val": null
+            },
+            "local_faq_question_2": {
+                "has": "NO",
+                "len": null,
+                "val": null
+            },
+            "local_faq_answer_2": {
+                "has": "NO",
+                "len": null,
+                "val": null
+            },
+            "local_faq_question_3": {
+                "has": "NO",
+                "len": null,
+                "val": null
+            },
+            "local_faq_answer_3": {
+                "has": "NO",
+                "len": null,
+                "val": null
+            },
+            "section_faq": {
+                "has": "NO",
+                "len": null,
+                "val": null
+            },
+            "section_local": {
+                "has": "YES",
+                "len": 1,
+                "val": "1"
+            },
+            "php_has_faq": "YES",
+            "php_local_pairs": 0,
+            "php_section_faq_on": "ON"
+        },
+        {
+            "ID": 32,
+            "slug": "tolyatti",
+            "local_faq_question_1": {
+                "has": "NO",
+                "len": null,
+                "val": null
+            },
+            "local_faq_answer_1": {
+                "has": "NO",
+                "len": null,
+                "val": null
+            },
+            "local_faq_question_2": {
+                "has": "NO",
+                "len": null,
+                "val": null
+            },
+            "local_faq_answer_2": {
+                "has": "NO",
+                "len": null,
+                "val": null
+            },
+            "local_faq_question_3": {
+                "has": "NO",
+                "len": null,
+                "val": null
+            },
+            "local_faq_answer_3": {
+                "has": "NO",
+                "len": null,
+                "val": null
+            },
+            "section_faq": {
+                "has": "NO",
+                "len": null,
+                "val": null
+            },
+            "section_local": {
+                "has": "YES",
+                "len": 1,
+                "val": "1"
+            },
+            "php_has_faq": "YES",
+            "php_local_pairs": 0,
+            "php_section_faq_on": "ON"
+        }
+    ],
+    "dist": {
+        "local_faq_question_1": {
+            "local_faq_question_1=\"\"": 1,
+            "local_faq_question_1=(no meta)": 19
+        },
+        "local_faq_answer_1": {
+            "local_faq_answer_1=\"\"": 1,
+            "local_faq_answer_1=(no meta)": 19
+        },
+        "local_faq_question_2": {
+            "local_faq_question_2=\"\"": 1,
+            "local_faq_question_2=(no meta)": 19
+        },
+        "local_faq_answer_2": {
+            "local_faq_answer_2=\"\"": 1,
+            "local_faq_answer_2=(no meta)": 19
+        },
+        "local_faq_question_3": {
+            "local_faq_question_3=\"\"": 1,
+            "local_faq_question_3=(no meta)": 19
+        },
+        "local_faq_answer_3": {
+            "local_faq_answer_3=\"\"": 1,
+            "local_faq_answer_3=(no meta)": 19
+        },
+        "section_faq": {
+            "section_faq=1": 1,
+            "section_faq=(no meta)": 19
+        },
+        "section_local": {
+            "section_local=1": 20
+        }
+    }
+}

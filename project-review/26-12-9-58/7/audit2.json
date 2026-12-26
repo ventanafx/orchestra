@@ -1,0 +1,42 @@
+{
+    "registry_faq": {
+        "order": 10,
+        "label": "FAQ",
+        "partial": "faq",
+        "toggle": "section_faq",
+        "has_data": "yk_city_has_faq"
+    },
+    "has_faq_fn": "YES",
+    "attachment_73": {
+        "post_type": "attachment",
+        "status": "inherit",
+        "title": "12.webp",
+        "mime": "image/webp",
+        "guid": "https://ya-kurier.local/wp-content/uploads/2026/12/12.webp",
+        "file": "C:\\Users\\user\\Local Sites\\ya-kurier\\app\\public/wp-content/uploads/2026/12/12.webp",
+        "exists": "YES",
+        "bytes": 10792,
+        "sha256": "1590d008b5c4289c0fad0663c0fd164711a319a96a6acabd2a0019050f60cdcf",
+        "width": 600,
+        "height": 600,
+        "alt": "",
+        "caption": "",
+        "sizes": [
+            "medium",
+            "thumbnail"
+        ]
+    },
+    "theme_12webp": {
+        "bytes": 10792,
+        "sha256": "1590d008b5c4289c0fad0663c0fd164711a319a96a6acabd2a0019050f60cdcf",
+        "identical_to_73": "YES"
+    },
+    "faq_php_q8": "moskva'` (RD-1); the pair lives in this file;\r\n * 3) local pairs — yk_city_local_faq( $city ) (both fields must be filled).\r\n *\r\n * Output (DESIGN_SYSTEM_SPEC §7.9; RD-2/RD-4):\r\n * section.yk-section.yk-faq-section → .yk-container → .yk-section-head\r\n * (h2.yk-section-head__title «Частые вопросы») → div.yk-faq →\r\n * details.yk-faq__item → summary.yk-faq__q (first child; text in <span>) →\r\n * div.yk-faq__a > <p>.\r\n *\r\n * RD-2: the open/close marker is a CSS pseudo-element — no SVG/icons here.\r\n * RD-3: no automatic de-duplication (duplicate control is editorial).\r\n * RD-5: `section_faq` is checked by the sections registry, not here.\r\n *\r\n * Contract (D-3): the city c",
+    "faq_php_heading": "Частые вопросы",
+    "faq_php_uses_image": "questions__art",
+    "faq_functions": [
+        "yk_city_common_faq",
+        "yk_city_local_faq",
+        "yk_city_has_faq"
+    ]
+}

@@ -1,0 +1,68 @@
+{
+  "390": {
+    "init": {
+      "headers": 8,
+      "panels": 8,
+      "ariaExpanded": 8,
+      "ariaControls": 8,
+      "tabindex": 0,
+      "roles": [
+        null
+      ],
+      "hiddenPanels": 8,
+      "firstLinked": true
+    },
+    "clickTest": {
+      "before": {
+        "exp": "false",
+        "h": 0
+      },
+      "after": {
+        "exp": "true",
+        "h": 75
+      },
+      "closed": {
+        "exp": "false",
+        "h": 0
+      }
+    },
+    "kb": {
+      "afterEnter": "true",
+      "afterSpace": "false"
+    },
+    "errs": []
+  },
+  "1440": {
+    "init": {
+      "headers": 8,
+      "panels": 8,
+      "ariaExpanded": 8,
+      "ariaControls": 8,
+      "tabindex": 0,
+      "roles": [
+        null
+      ],
+      "hiddenPanels": 8,
+      "firstLinked": true
+    },
+    "clickTest": {
+      "before": {
+        "exp": "false",
+        "h": 0
+      },
+      "after": {
+        "exp": "true",
+        "h": 75
+      },
+      "closed": {
+        "exp": "false",
+        "h": 0
+      }
+    },
+    "kb": {
+      "afterEnter": "true",
+      "afterSpace": "false"
+    },
+    "errs": []
+  }
+}

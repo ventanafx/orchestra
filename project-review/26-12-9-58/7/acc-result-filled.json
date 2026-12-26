@@ -1,0 +1,29 @@
+{
+    "overrides_filled": "YES",
+    "eight": {
+        "bytes": 6200,
+        "panes": 8,
+        "headers": 8,
+        "panels": 16,
+        "cond_ui": 0,
+        "empty_wrap": 0
+    },
+    "eleven_pc11": {
+        "bytes": 8146,
+        "panes": 11,
+        "headers": 11,
+        "panels": 22,
+        "cond_ui": 3,
+        "empty_wrap": 3
+    },
+    "eleven_pc8": {
+        "bytes": 8145,
+        "panes": 11,
+        "headers": 11,
+        "panels": 22,
+        "cond_ui": 3,
+        "empty_wrap": 3
+    },
+    "pc_mismatch_identical": "NO",
+    "faqSchema_off": 0
+}

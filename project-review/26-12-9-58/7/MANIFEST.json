@@ -1,0 +1,57 @@
+﻿[
+    {
+        "file":  "acc-browser.json",
+        "bytes":  1101,
+        "sha256":  "17e1f18f8467617d09fd783e45447f5ee0992041c225edcfbd2736302d6d6f40"
+    },
+    {
+        "file":  "acc-result-empty.json",
+        "bytes":  568,
+        "sha256":  "36ad60c1ab81758c28731971e2344cae956ec816291f1de4352a9ed5d3785b1f"
+    },
+    {
+        "file":  "acc-result-filled.json",
+        "bytes":  573,
+        "sha256":  "7a15be41f00f1b598fee250b2027b28dfdffe8537c32d13efbfb27143ecf16e5"
+    },
+    {
+        "file":  "acc11-empty.html",
+        "bytes":  6204,
+        "sha256":  "e0e705fd96599d6819dae9fc66279dc021b3f7b5152f1a89e1a6cc08b5e4d357"
+    },
+    {
+        "file":  "acc11-filled.html",
+        "bytes":  8146,
+        "sha256":  "00f537506c74e441436baa6a7454dab14c531394a68d432384386ad0c47855a1"
+    },
+    {
+        "file":  "acc8.html",
+        "bytes":  6200,
+        "sha256":  "e23bb0a259248ef670de23a00834606afb50a763e7aec86c1d5c576217544bd6"
+    },
+    {
+        "file":  "accordion-8-panes-opened.png",
+        "bytes":  10796,
+        "sha256":  "aa42920c44c38bf05da4bb2bb01547e07bdebe542e2cca41b84d567cbf6588aa"
+    },
+    {
+        "file":  "accordion-sample.json",
+        "bytes":  41123,
+        "sha256":  "61b212623a0dbf60bdcb73ab48f14bce1619d12e1f24d8f6915c1916ecdb4f1e"
+    },
+    {
+        "file":  "ASTRA_M5_2_E8_A_FAQ_ARCHITECTURE_READINESS_REPORT.md",
+        "bytes":  27552,
+        "sha256":  "7e2d73cfd305dffb4b33ab54cb94fc804157fda3c4c219dd0c8dea1e2c3cfd7a"
+    },
+    {
+        "file":  "audit1.json",
+        "bytes":  31992,
+        "sha256":  "57d825be7b24b1e9456e116cc6b8a12fd3bbce886a970c3a8cbfb42e1bd37d50"
+    },
+    {
+        "file":  "audit2.json",
+        "bytes":  1972,
+        "sha256":  "c3b02538bd4b03b6de4302d6628646565a6d8c55a12f38396f33821b0ad4e408"
+    }
+]
